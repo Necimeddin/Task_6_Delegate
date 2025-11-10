@@ -1,0 +1,8 @@
+C:\Visual tasks\video_12_delegate\bin\Debug\video_12_delegate.exe.config
+C:\Visual tasks\video_12_delegate\bin\Debug\video_12_delegate.exe
+C:\Visual tasks\video_12_delegate\bin\Debug\video_12_delegate.pdb
+C:\Visual tasks\video_12_delegate\obj\Debug\video_12_delegate.csproj.AssemblyReference.cache
+C:\Visual tasks\video_12_delegate\obj\Debug\video_12_delegate.csproj.CoreCompileInputs.cache
+C:\Visual tasks\video_12_delegate\obj\Debug\video_12_delegate.exe
+C:\Visual tasks\video_12_delegate\obj\Debug\video_12_delegate.pdb
+C:\Visual tasks\video_12_delegate\obj\Debug\video_12_delegate.exe.config
